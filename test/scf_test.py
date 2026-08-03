@@ -2,7 +2,7 @@ import unittest
 import random
 import numpy as np
 import copy
-from imgtools.scf import SingleCellFeature
+from reptile.scf import SingleCellFeature
 from alabtools.utils import Genome, Index
 
 class TestSingleCellFeature(unittest.TestCase):
