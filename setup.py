@@ -4,14 +4,14 @@ with open("README.md", "r") as fh:
     long_description = fh.read()
 
 setup(
-    name="imgtools",
+    name="RepTile",
     version="0.94",
     author="Francesco Musella",
     author_email="fmusella@g.ucla.edu",
-    description="A set of tools for single-cell DNA imaging processing",
+    description="Inference of single-locus DNA replication states from genome-wide multiplexed DNA FISH",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="",
+    url="https://github.com/alberlab/RepTile",
     packages=find_packages(),
     classifiers=[
         "Programming Language :: Python :: 3",

@@ -1,8 +1,8 @@
 import unittest
 import random
 import numpy as np
-from imgtools.cte import ChromatinTracingExperiment
-from imgtools.cte import validator
+from reptile.cte import ChromatinTracingExperiment
+from reptile.cte import validator
 from alabtools.utils import Genome, Index
 
 class TestChromatinTracingExperiment(unittest.TestCase):

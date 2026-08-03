@@ -383,7 +383,7 @@ def run_knn_composition(cte: ChromatinTracingExperiment, config: dict) -> None:
             - 'pairs' (list): [(src_track, tgt_track), ...] to compute.
             - 'filename' (str): output HDF5 path.
             - 'neighbors' (list, optional): the k sweep. Default DEFAULT_NEIGHBORS.
-            - 'parallel' (dict): controller config (see imgtools.parallel).
+            - 'parallel' (dict): controller config (see reptile.parallel).
     """
     # Validate the neighbour sweep early, with a clear message.
     neighbors = config.get('neighbors', DEFAULT_NEIGHBORS)

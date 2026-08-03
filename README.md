@@ -1,5 +1,5 @@
-# imgtools
-Tools for Single-Cell 3D Imaging Data Analysis
+# RepTile
+Inference of single-locus DNA replication states from genome-wide multiplexed DNA FISH.
 
 ## Installation
 
@@ -27,7 +27,13 @@ conda install -c conda-forge \
     -y
 ```
 
-Finally, install imgtools:
+Finally, install RepTile:
 ```bash
-pip install git+https://github.com/fmusella/imgtools.git
+pip install git+https://github.com/alberlab/RepTile.git
+```
+
+## Usage
+
+```python
+from reptile.cte import ChromatinTracingExperiment
 ```

@@ -3,8 +3,8 @@ import os
 import random
 import numpy as np
 from alabtools.utils import Genome, Index
-from imgtools.cte.fofct import read_fofct
-from imgtools.cte.cte_utils import get_index_and_attrs
+from reptile.cte.fofct import read_fofct
+from reptile.cte.cte_utils import get_index_and_attrs
 
 # Set the parameters for the test
 TEST_PARAMS = {'ncell': 10,
